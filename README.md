@@ -20,7 +20,7 @@ Android Edge may add a home-screen shortcut without registering a share target. 
 
 ## Data
 
-The atlas currently covers **152 places in 5 countries**, with **25 city directories**. Of the 150 places with coordinates, 146 are estimates from saved links and 4 are original dropped pins. Two listings still need coordinates. [Live coverage and downloads](https://subtlesayak.github.io/Mutta-Puffs-Database/about/#data)
+The atlas currently covers **155 places in 5 countries**, with **25 city directories**. Of the 150 places with coordinates, 146 are estimates from saved links and 4 are original dropped pins. Five listings still need coordinates. [Live coverage and downloads](https://subtlesayak.github.io/Mutta-Puffs-Database/about/#data)
 
 [Download the latest Maps export](data/mutta-puffs-everywhere.csv). It contains 152 rows, including 151 entries with Maps links and one tag-only entry (`Nive backery`). The original titles, notes, URLs, tags, comments, and row order are preserved. Four links point directly to coordinates. Places with the same name and different links have their own rows.
 
