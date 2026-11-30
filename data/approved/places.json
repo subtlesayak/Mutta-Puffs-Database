@@ -1,1 +1,98 @@
-[]
+[
+  {
+    "id": "mpdb-70ee8e9ed365",
+    "name": "Rijo Bake House",
+    "category": "Bakery or confectionery",
+    "location": {
+      "latitude": null,
+      "longitude": null,
+      "accuracy": "unknown",
+      "locality": "Chottanikkara",
+      "city": "Kochi",
+      "district": "Ernakulam",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "verification": {
+      "status": "unverified",
+      "last_verified": null,
+      "reference": null
+    },
+    "source": {
+      "kind": "community",
+      "reference": "https://github.com/subtlesayak/Mutta-Puffs-Database/issues/22",
+      "source_row": null,
+      "import_key": null
+    },
+    "map_links": {
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=Rijo%20Bake%20House%2C%20Chottanikkara",
+      "apple_maps": "https://maps.apple.com/search?query=Rijo%20Bake%20House%2C%20Chottanikkara"
+    },
+    "note": null,
+    "photos": []
+  },
+  {
+    "id": "mpdb-076c369c3e13",
+    "name": "Kamala Cinemas",
+    "category": "Landmark or institution",
+    "location": {
+      "latitude": null,
+      "longitude": null,
+      "accuracy": "unknown",
+      "locality": "Vadapalani",
+      "city": "Chennai",
+      "district": "Chennai",
+      "state": "Tamil Nadu",
+      "country": "India"
+    },
+    "verification": {
+      "status": "unverified",
+      "last_verified": null,
+      "reference": null
+    },
+    "source": {
+      "kind": "community",
+      "reference": "https://github.com/subtlesayak/Mutta-Puffs-Database/issues/23",
+      "source_row": null,
+      "import_key": null
+    },
+    "map_links": {
+      "google_maps": "https://maps.app.goo.gl/ENXonFrBq6EauNuu9",
+      "apple_maps": "https://maps.apple.com/search?query=Kamala%20Cinemas%2C%20Vadapalani%2C%20Chennai"
+    },
+    "note": null,
+    "photos": []
+  },
+  {
+    "id": "mpdb-4b98b9624bb2",
+    "name": "Lakshmi Iyengar Bakery and Sweets",
+    "category": "Bakery or confectionery",
+    "location": {
+      "latitude": null,
+      "longitude": null,
+      "accuracy": "unknown",
+      "locality": "TC Palya Main Road",
+      "city": "Bengaluru",
+      "district": "Bangalore",
+      "state": "Karnataka",
+      "country": "India"
+    },
+    "verification": {
+      "status": "unverified",
+      "last_verified": null,
+      "reference": null
+    },
+    "source": {
+      "kind": "community",
+      "reference": "https://github.com/subtlesayak/Mutta-Puffs-Database/issues/24",
+      "source_row": null,
+      "import_key": null
+    },
+    "map_links": {
+      "google_maps": "https://maps.app.goo.gl/PAUXn4eePxupwSxU6",
+      "apple_maps": "https://maps.apple.com/search?query=Lakshmi%20Iyengar%20Bakery%20and%20Sweets%2C%20TC%20Palya%20Main%20Road%2C%20Bengaluru"
+    },
+    "note": null,
+    "photos": []
+  }
+]
